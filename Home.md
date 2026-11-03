@@ -69,7 +69,7 @@ int ping() {
 Informações relevantes;
 
 Int = Varíavel.
-# = Define os pinos de saída. 
+Hashtag = Define os pinos de saída. 
 Echo = Recebe Pulso. 
 Trig = Envia o puslo.
-**Nesse caso fizemos com o LEE, caso a distancia entre o obstaculo seja menor que 15cm, a luz vermelha acende**
+**Nesse caso fizemos com o LED, caso a distancia entre o obstaculo seja menor que 15cm, a luz vermelha acende**
