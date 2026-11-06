@@ -45,6 +45,8 @@ void loop() {
   }
 
   delay(60); //60ms entre leituras para evitar eco residual
+<img width="3024" height="4032" alt="IMG_3619" src="https://github.com/user-attachments/assets/402f619c-233e-4f9b-ac01-aa9508ccd36c" />
+
 }
 
 // Função para ler o sensor e retornar o valor em cm.
