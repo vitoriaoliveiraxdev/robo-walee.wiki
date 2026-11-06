@@ -3,6 +3,8 @@
 **Ferramentas; **
 Arduino Uno
 Sonsor HC-SR04
+<img width="2268" height="3024" alt="IMG_3627 (1)" src="https://github.com/user-attachments/assets/78c58fce-a8d6-480f-a367-e9386b45076c" />
+
 Jumpers coloridos
 Cabo USB
 
@@ -44,7 +46,9 @@ void loop() {
     digitalWrite(11, LOW);
   }
 
-  delay(60); //60ms entre leituras para evitar eco residual
+  delay(60); //60ms entre leituras para evita
+<img width="290" height="386" alt="IMG_3627 (1) (1)" src="https://github.com/user-attachments/assets/92569de0-8a31-407f-a543-ab8c1406b182" />
+r eco residual
 
 <img width="2268" height="3024" alt="IMG_3627 (1)" src="https://github.com/user-attachments/assets/4eada7c8-f4dc-41ed-be39-697aa84fe566" />
 
