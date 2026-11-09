@@ -10,7 +10,7 @@ Somos estudantes de TI no Senac, e esse é o nosso projeto integrador. Antes de 
 Sou a Vitória Oliveira. 
 
 
-**Ferramentas; **
+**Ferramentas;**
 
 Chassí Robôtico 2WD
 
