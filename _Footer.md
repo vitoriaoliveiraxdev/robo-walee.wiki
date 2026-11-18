@@ -1,7 +1,7 @@
 
 # 🤖 WIKI DO WALEE
 
-- [1. Apresentação](LINK-DA-PAGINA)
+- [1. Apresentação](https://github.com/vitoriaoliveiraxdev/robo-walee/wiki/1%C2%B0-Ep.-(Apresenta%C3%A7%C3%A3o))
 - [2. Lista de materiais](LINK-DA-PAGINA)
 - [3. Montagem da base do robô](LINK-DA-PAGINA)
 - [4. Soldagem dos fios](LINK-DA-PAGINA)
